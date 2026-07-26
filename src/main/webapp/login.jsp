@@ -12,7 +12,7 @@
 </head>
 <body>
 
-<h1>Hi there, WellcomeBak</h1>
+<h1>Login</h1>
 
 <%if (request.getAttribute("error") != null) { %>
 
@@ -22,16 +22,38 @@
 <% } %>
 
 
-<form action="register" method="post">
-    <label for="email">Please Enter Your Email Address</label>
-    <input type="email" id="email" name="email" required>
-    <br>
+<form action="login" method="post">
 
-    <label for="password">Please Enter Your Password</label>
-    <input type="password" id="password" name="password" required>
-    <br>
+    <table>
+        <tr>
+            <th>Email</th>
+            <td>
+                <input type="email" id="email" name="email" required>
+            </td>
+        </tr>
+        <tr>
+            <th>Password</th>
+            <td>
+                <input type="password" id="password" name="password" required>
+            </td>
+        </tr>
+        <tr>
+            <th></th>
+            <td>
+                <input type="submit">Login</input>
+            </td>
+        </tr>
+    </table>
 
-    <button type="submit">Login</button>
+<%--    <label for="email">Please Enter Your Email Address</label>--%>
+<%--    <input type="email" id="email" name="email" required>--%>
+<%--    <br>--%>
+
+<%--    <label for="password">Please Enter Your Password</label>--%>
+<%--    <input type="password" id="password" name="password" required>--%>
+<%--    <br>--%>
+
+<%--    <button type="submit">Login</button>--%>
 </form>
 
 <p>You haven't a account? <a href="register.jsp.jsp">Go to Register</a></p>
