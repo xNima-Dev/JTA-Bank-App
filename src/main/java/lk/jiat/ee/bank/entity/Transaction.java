@@ -6,6 +6,9 @@ import java.time.LocalDateTime;
 
 @Entity
 @Table(name = "transactions")
+@NamedQueries({
+    @NamedQuery(name = "Transaction.findByAccountNo", query = "SELECT t FROM Transaction t WHERE t.accountNo = :accountNo OR t.relatedAccountNo = :accountNo ORDER BY t.timestamp DESC")
+})
 public class Transaction {
 
     @Id
