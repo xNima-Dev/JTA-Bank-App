@@ -1,7 +1,8 @@
 # JTA Bank Application 🏦
 
-![JTA Bank Cover](<img width="1279" height="750" alt="Screenshot 2026-07-26 at 10 33 48" src="https://github.com/user-attachments/assets/61f3858f-ff77-4df2-9321-7e287a09d8bd" />
-)
+![JTA Bank Cover]
+<img width="1279" height="750" alt="Screenshot 2026-07-26 at 10 33 48" src="https://github.com/user-attachments/assets/fe0668a7-08b8-4de7-bbc1-bc9b0518e906" />
+
 
 A robust, enterprise-grade banking web application built with **Java EE (Jakarta EE)**, **EJB (Enterprise JavaBeans)**, and **JPA (Java Persistence API)**. It features a modern, premium **Dark Mode Glassmorphism** user interface.
 
@@ -29,9 +30,9 @@ A robust, enterprise-grade banking web application built with **Java EE (Jakarta
 
 *(Replace these placeholder links with actual screenshots of your application)*
 
-| Dashboard | Transfer Funds |
-| --- | --- |
-| ![Dashboard](https://via.placeholder.com/500x300/1e1b4b/ffffff?text=Dashboard+Screenshot) | ![Transfer](https://via.placeholder.com/500x300/1e1b4b/ffffff?text=Transfer+Screenshot) |
+| Transfer Funds |
+<img width="1280" height="776" alt="Screenshot 2026-07-26 at 10 34 12" src="https://github.com/user-attachments/assets/55326e94-626e-459e-87ba-32967fd34e17" />
+
 
 ## ⚙️ Setup and Installation
 
@@ -63,4 +64,4 @@ The application relies heavily on **EJB Container-Managed Transactions (CMT)**. 
 Contributions, issues, and feature requests are welcome!
 
 ---
-*Designed & Developed with ❤️ by [Your Name]*
+*Designed & Developed with ❤️ by xNima-Dev
