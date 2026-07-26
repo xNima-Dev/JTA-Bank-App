@@ -1,6 +1,7 @@
 # JTA Bank Application 🏦
 
-![JTA Bank Cover](https://via.placeholder.com/1200x400/0f172a/ffffff?text=JTA+Bank+-+Enterprise+Java+Application)
+![JTA Bank Cover](<img width="1279" height="750" alt="Screenshot 2026-07-26 at 10 33 48" src="https://github.com/user-attachments/assets/61f3858f-ff77-4df2-9321-7e287a09d8bd" />
+)
 
 A robust, enterprise-grade banking web application built with **Java EE (Jakarta EE)**, **EJB (Enterprise JavaBeans)**, and **JPA (Java Persistence API)**. It features a modern, premium **Dark Mode Glassmorphism** user interface.
 
