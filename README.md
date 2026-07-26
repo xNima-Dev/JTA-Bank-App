@@ -28,9 +28,7 @@ A robust, enterprise-grade banking web application built with **Java EE (Jakarta
 
 ## 📸 Screenshots
 
-*(Replace these placeholder links with actual screenshots of your application)*
-
-| Transfer Funds |
+Transfer Funds 
 <img width="1280" height="776" alt="Screenshot 2026-07-26 at 10 34 12" src="https://github.com/user-attachments/assets/55326e94-626e-459e-87ba-32967fd34e17" />
 
 
