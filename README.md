@@ -36,7 +36,7 @@ Transfer Funds
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/yourusername/JTA-Bank-App.git
+   git clone https://github.com/xNima-Dev/JTA-Bank-App.git
    ```
 
 2. **Configure Database:**
@@ -62,4 +62,13 @@ The application relies heavily on **EJB Container-Managed Transactions (CMT)**. 
 Contributions, issues, and feature requests are welcome!
 
 ---
+---
+
+### 👨‍💻 Developer
+**Nimsara Kavidu**
+*Enterprise Fullstack & Mobile Engineer*
+- GitHub: [@xNima-Dev](https://github.com/xNima-Dev)
+- LinkedIn: [Nimsara Kavidu](https://www.linkedin.com/in/nimsara-kavindhu-014ba7301)
+- 📧 nimsarakavindhu@gmail.com
+  
 *Designed & Developed with ❤️ by xNima-Dev
